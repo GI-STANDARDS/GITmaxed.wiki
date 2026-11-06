@@ -1,21 +1,3 @@
-<style>
-.gm-doc{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.65;color:#1f2328;max-width:860px}
-.gm-doc h1{font-size:1.9em;margin:.2em 0 .5em;color:#0969da;line-height:1.25}
-.gm-doc h2{font-size:1.35em;margin:1.4em 0 .45em;color:#0969da;border-bottom:1px solid #d8dee4;padding-bottom:.25em}
-.gm-doc p{margin:.55em 0}
-.gm-doc ul,.gm-doc ol{margin:.5em 0 .8em;padding-left:1.5em}
-.gm-doc li{margin:.25em 0}
-.gm-doc table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.95em}
-.gm-doc th,.gm-doc td{border:1px solid #d0d7de;padding:.45em .65em;text-align:left;vertical-align:top}
-.gm-doc th{background:#f6f8fa;font-weight:600}
-.gm-doc strong{color:#24292f}
-.gm-lede{font-size:1.06em;color:#3a3f44}
-.gm-callout{border-left:4px solid #0969da;background:#ddf4ff;padding:.65em .9em;margin:.9em 0;border-radius:0 6px 6px 0}
-.gm-faq{border:1px solid #d0d7de;border-radius:8px;margin:.7em 0}
-.gm-faq summary{cursor:pointer;font-weight:600;padding:.6em .9em;background:#f6f8fa;border-radius:8px}
-.gm-faq[open] summary{border-bottom:1px solid #d0d7de}
-.gm-faq .gm-a{padding:.2em .9em .8em}
-</style>
 <article class="gm-doc">
 <h1>What Is GITmaxed? — Definition, Purpose, and Features</h1>
 <p class="gm-lede"><strong>GITmaxed</strong> is a free Git desktop client for Windows that lets you work with multiple GitHub.com accounts at the same time. It is a fork of GitHub Desktop — the official desktop application from GitHub — rebuilt with simultaneous multi-account support, per-repository account assignment, and complete GITmaxed branding, and it always follows the latest stable upstream release.</p>
