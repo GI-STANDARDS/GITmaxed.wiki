@@ -39,5 +39,5 @@
 <p class="gm-fix"><strong>Fix:</strong> antivirus may have quarantined files inside the app's Git directory after an update. Restore the quarantined folder or reinstall GITmaxed, and consider an antivirus exclusion for the install path if the false positive persists.</p>
 
 <h2>Still stuck?</h2>
-<p>Report the issue with: your GITmaxed version (Help → About), Windows version, the exact operation failing, and any error text from the app. That combination is enough for maintainers to reproduce most problems.</p>
 </article>
+https://github.com/GI-STANDARDS/GITmaxed/issues
